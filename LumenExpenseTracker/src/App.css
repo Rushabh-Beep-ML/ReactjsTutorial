@@ -1,0 +1,20 @@
+body{
+  height:100vh;
+  width:100%;
+  background-color:black;
+  color:white;
+  overflow-x:hidden
+}
+
+.Header{
+  position:absolute;
+  left:43%;
+  top:10%;
+  transform:translateX(-50%, -50%)
+}
+
+.Header span{
+  font-size:30px;
+  font-weight:300;
+  
+}

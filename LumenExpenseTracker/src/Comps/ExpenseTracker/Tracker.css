@@ -1,0 +1,81 @@
+.title{
+    display:flex;
+    flex-direction:column;
+}
+.Amount{
+    display:flex;
+    flex-direction:column;
+}
+
+.Category{
+    display:flex;
+    flex-direction:column;
+}
+input{
+    height:60px;
+    font-family:sans-serif;
+    font-weight:300;
+    font-style:normal;
+    border-radius:15px;
+    background-color:black;
+    padding-left:30px;
+    color:white;
+    width:500px;
+}
+
+.Main-Tracker-Section{
+    background-color:white;
+    height:500px;
+    border-radius:30px;
+    width:600px;
+    display: flex;
+    position:absolute;
+    
+    left:15%;
+    top:30% ;
+      justify-content:center;
+    align-items:center;
+    
+
+}
+
+#Category{
+    height:60px;
+    width:500px;
+    border-radius:15px;
+    color:white;
+    background-color:black;
+}
+
+.Btn button{
+    height:40px;
+    background-color:grey;
+    width:500px;
+    outline:none;
+    border:none;
+    font-family:sans-serif;
+    font-weight:300;
+    font-style:normal;
+    color:white;
+    
+    margin-top:10px;
+    border-radius:15px;
+    
+}
+
+@media (min-width:376px) and (max-width:677px){
+
+    .Main-Tracker-Section{
+           background-color: white;
+    height: 500px;
+    border-radius: 30px;
+    width: 461px;
+    display: flex;
+    position: absolute;
+    left: 2%;
+    top: 30%;
+    justify-content: center;
+    align-items: center;
+    }
+
+}
